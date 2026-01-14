@@ -12,7 +12,7 @@ public class DemoLogProducer {
 
     private static final Logger log = LoggerFactory.getLogger(DemoLogProducer.class);
 
-    @Scheduled(fixedRate = 1000)
+    @Scheduled(fixedRate = 2000)
     public void logSomething() {
         log.info("Demo heartbeat log at {}", Instant.now());
     }
