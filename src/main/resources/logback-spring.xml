@@ -1,0 +1,15 @@
+<configuration>
+
+    <springProperty name="DD_ENABLED" source="dazzleduck.enabled"/>
+
+    <if condition='property("DD_ENABLED").equalsIgnoreCase("true")'>
+        <then>
+            <appender name="DAZZLEDUCK" class="io.dazzleduck.sql.logback.LogForwardingAppender"/>
+        </then>
+    </if>
+
+    <root level="INFO">
+        <appender-ref ref="DAZZLEDUCK"/>
+    </root>
+
+</configuration>
