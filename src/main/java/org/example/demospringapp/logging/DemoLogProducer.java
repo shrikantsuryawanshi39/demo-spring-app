@@ -1,4 +1,4 @@
-package org.example.demospringapp;
+package org.example.demospringapp.logging;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
