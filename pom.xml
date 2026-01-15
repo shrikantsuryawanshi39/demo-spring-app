@@ -47,7 +47,7 @@
         <dependency>
             <groupId>io.dazzleduck.sql</groupId>
             <artifactId>dazzleduck-sql-logback</artifactId>
-            <version>0.0.13-SNAPSHOT</version>
+            <version>0.0.14</version>
             <exclusions>
                 <exclusion>
                     <groupId>org.slf4j</groupId>
@@ -63,7 +63,7 @@
         <dependency>
             <groupId>io.dazzleduck.sql</groupId>
             <artifactId>dazzleduck-sql-micrometer</artifactId>
-            <version>0.0.13-SNAPSHOT</version>
+            <version>0.0.14</version>
         </dependency>
         <dependency>
             <groupId>org.codehaus.janino</groupId>
